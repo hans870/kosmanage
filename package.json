@@ -1,0 +1,32 @@
+{
+  "name": "kosmanage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/api.test.js",
+    "start": "node server/index.js",
+    "rehearsal": "node test/e2e.cjs",
+    "build:web": "node web/build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "pdfkit": "^0.21.0"
+  },
+  "devDependencies": {
+    "@noble/hashes": "^2.5.1",
+    "buffer": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "sql.js": "^1.17.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
